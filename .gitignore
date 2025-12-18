@@ -1,2 +1,47 @@
-/testing
+# Environment
 .env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Models
+models/whisper/*
+models/ollama/*
+!models/.gitkeep
+
+# Logs
+*.log
+services/gateway/logs/*
+!services/gateway/logs/.gitkeep
+
+# Docker
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sessions
+services/orchestrator/sessions/*
+!services/orchestrator/sessions/.gitkeep

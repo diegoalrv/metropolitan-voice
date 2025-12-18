@@ -8,7 +8,7 @@ Sistema de control por voz para plataforma de mapas geoespaciales usando LLM rou
 Audio → STT (Whisper) → Orchestrator (Llama 3.2 3B) → MCP Server → Backend (Django)
 ```
 
-El sistema se integra con tu backend existente **sin modificarlo**, actuando como un cliente WebSocket más.
+El sistema se integra con el backend existente **sin modificarlo**, actuando como un cliente WebSocket más.
 
 ## 📋 Requisitos Previos
 

@@ -45,3 +45,5 @@ htmlcov/
 # Sessions
 services/orchestrator/sessions/*
 !services/orchestrator/sessions/.gitkeep
+
+files/
